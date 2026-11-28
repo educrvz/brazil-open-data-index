@@ -1,7 +1,20 @@
 # Progress — Brazil Open Data Index
 
+| ID | Item | Stage | Updated | Link |
+|---|---|---|---|---|
+| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | deployed | 2026-11-15 | |
+| bodi-2 | Create Notion integration "project-kit sync" and set NOTION_TOKEN secret (here and project-kit) | captured | 2026-11-15 | |
+| bodi-3 | Re-check ANTT, GeoSGB and MDS VIS DATA links (were down on 2026-11-15) | captured | 2026-11-15 | |
+| bodi-4 | 9 CSV rows still hold several URLs/notes in one cell (cards use the first URL) | captured | 2026-11-15 | |
+| bodi-5 | Re-check all links every few months (`npm run check:links`) | captured | 2026-11-15 | |
+
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
+
+## 2026-11-28 — Items table for Supervisor (Claude Sonnet, Supervisor U12)
+The table at the top lists open items by stage (captured, in progress, fixed, deployed, tested, dropped).
+Supervisor reads it for the morning brief; update a row's Stage and Updated date when an item moves.
+Drafted from the latest Open lines, Edu to trim.
 
 ## 2026-11-19 — Fix high Dependabot alerts (Edu + Claude Code)
 
