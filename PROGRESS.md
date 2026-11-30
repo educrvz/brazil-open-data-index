@@ -1,16 +1,29 @@
 # Progress — Brazil Open Data Index
 
-| ID | Item | Stage | Updated | Link |
-|---|---|---|---|---|
-| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | fixed | 2026-11-29 | https://brazil-open-data-index.goatcounter.com |
-| bodi-2 | Create Notion integration "project-kit sync" and set NOTION_TOKEN secret (here and project-kit) | captured | 2026-11-15 | |
-| bodi-3 | Re-check ANTT, GeoSGB and MDS VIS DATA links (were down on 2026-11-15) | captured | 2026-11-15 | |
-| bodi-4 | 9 CSV rows still hold several URLs/notes in one cell (cards use the first URL) | captured | 2026-11-15 | |
-| bodi-5 | Re-check all links every few months (`npm run check:links`) | captured | 2026-11-15 | |
-| bodi-6 | Confirm GoatCounter account email; see latest log for handoff and criteria | captured | 2026-11-29 | https://brazil-open-data-index.goatcounter.com/ |
+| ID | Item | Stage | Updated | Link | Context | Next action | Completion criteria | Waiting on | Review date |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | fixed | 2026-11-29 | https://brazil-open-data-index.goatcounter.com |  |  |  |  |  |
+| bodi-2 | Connect the project registry and catalog to Notion | fixed | 2026-11-30 | [Workflow receipt](https://github.com/educrvz/brazil-open-data-index/actions/runs/46314900870) | Both named repositories show the secret was set on November 17. The November 29 workflow updated this catalog’s Notion project. | The Notion connection was verified. | Secret exists in both repositories and a completed run identifies the updated project page. |  |  |
+| bodi-3 | Recheck ANTT, GeoSGB and MDS VIS DATA | fixed | 2026-11-30 | [GeoSGB](https://geosgb.sgb.gov.br/) · [MDS notice](https://www.gov.br/mds/pt-br/avisos) · [ANTT context](https://www.gov.br/antt/pt-br/assuntos/passageiros/monitriip) | ANTT returned its dataset catalog on retry. GeoSGB returned its data services. MDS redirected to its maintenance notice. | The three sources were checked and the results recorded. | All three endpoints checked for usable content. The MDS data service retains its previous verification date and has a review item. |  |  |
+| bodi-4 | Separate the primary and secondary catalog links | fixed | 2026-11-30 | [Catalog](data/sources.csv) · [Portuguese text](data/sources-pt.csv) | The nine combined entries comprised five secondary portals and four API documentation notes. Existing endpoints, qualifiers and API templates were preserved. | The nine entries were cleaned up and the five additional card links were verified. | All 144 primary cells contain one clean URL. Five formerly hidden links are accessible in both languages. The other four Docs fields contain only their documentation URL. | | |
+| bodi-5 | Check the catalog links each quarter | in progress | 2026-11-30 | [Link checker](scripts/check-links.mjs) | The November check is recorded below. The next quarterly check is scheduled for the end of February. | Run the quarterly link check and review the failures. | Record the link count and each unresolved group, manually check uncertain outcomes, then set the next review date. |  | 2027-02-28 |
+| bodi-6 | Confirm GoatCounter account email; see latest log for handoff and criteria | captured | 2026-11-29 | https://brazil-open-data-index.goatcounter.com/ |  |  |  |  |  |
+| bodi-7 | Check whether the unavailable catalog sources have recovered | in progress | 2026-11-30 | [MDS tool](https://aplicacoes.cidadania.gov.br/vis/data3/data-explorer.php) | MDS returns a temporary maintenance notice. The November review logged 25 transport or HTTP failures. ANAC DataSearch worked on direct verification. See the provider list below. | Check the affected portals and record which data services are available again. | Verify relevant data content at each source or record the remaining access limitation and a new check date. | Public data providers | 2026-12-07 |
 
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
+
+## 2026-11-30 — Restore secondary links and verify the catalog (Codex)
+
+Checked 165 distinct Source and Docs links. The checker counted 140 HTTP successes and 25 exceptions (nine HTTP 403, five HTTP 429, eleven connection, certificate or client errors). Three links changed host. ANTT timed out on the first request and then displayed its actual dataset catalog. GeoSGB displayed data services. The MDS VIS DATA link returned HTTP 200 at the ministry's temporary maintenance notice. Retained its previous data verification date.
+
+- HTTP 403: SICONFI documentation, Ceará transparency, Painel de Preços, SIDRA, IBGE aggregate documentation, IBGE services, IBGE Cidades, IBGE geoscience downloads and ANTAQ's yearbook.
+- HTTP 429: Mapa de Empresas, DREI directory, ANAC source and both ANATEL links.
+- Connection/certificate/client errors: transparency portals for Amapá, Rio Grande do Sul, Tocantins, Belém and Teresina; Fundação João Pinheiro; JUCAP; CAPES catalog; ANAC DataSearch; and the Bahia and Rio Grande do Sul open data portals. ANAC DataSearch loaded separately with cookies. Recheck the exceptions and the MDS notice December 7. The next quarterly review is February 28.
+- Cleaned up all nine source rows identified by mixed URLs, separators or an API pattern. STF, EPE/ONS, ANAC, INPI and CNPq now expose a secondary link through the existing Docs slot. The four other rows were IPEAdata, BCB SGS, CNJ DataJud and ANATEL. The endpoint template and access notes remain in the CSV. Every primary URL and access type is unchanged. Portuguese access descriptions accompany the seven changed descriptions.
+- Verified the existing Notion connection in both repositories via GitHub secret metadata. [November 29's run](https://github.com/educrvz/brazil-open-data-index/actions/runs/46314900870) explicitly recorded a successful project-row update.
+
+Checks: project build passed. Headless local page displayed 144 cards and all five secondary links in both languages. Release: local only. Notion: maintenance log updated.
 
 ## 2026-11-29 — GoatCounter site active and live counts verified (Edu + Codex)
 

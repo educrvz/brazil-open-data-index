@@ -1,7 +1,7 @@
 {
   "summary": {
     "sourceCount": 144,
-    "lastVerified": "2026-11-15",
+    "lastVerified": "2026-11-30",
     "domains": [
       "Agribusiness price indicators",
       "Agriculture & livestock",
@@ -171,8 +171,8 @@
       "url": "http://www.ipeadata.gov.br/",
       "rawUrl": "http://www.ipeadata.gov.br/",
       "docs": "http://www.ipeadata.gov.br/api/odata4/",
-      "rawDocs": "http://www.ipeadata.gov.br/api/odata4/ (OData v4); R ipeadatar; Python ipeadatapy",
-      "accessMethod": "API (OData) + R/Python pkgs + web query",
+      "rawDocs": "http://www.ipeadata.gov.br/api/odata4/",
+      "accessMethod": "OData v4 API, web queries, R (ipeadatar) and Python (ipeadatapy)",
       "accessType": "Open API",
       "formats": [
         "JSON",
@@ -187,7 +187,12 @@
       "authRequired": "None",
       "limitations": "Aggregates multiple primary sources; some series lag. Always cite original source for audits.",
       "relevance": "Market-entry/Demographics",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-15",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "API OData v4, consultas online, R (ipeadatar) e Python (ipeadatapy)"
+      }
     },
     {
       "id": "portal-da-transparencia-federal-4",
@@ -1949,7 +1954,7 @@
       "url": "https://www.bcb.gov.br/estatisticas/sgs",
       "rawUrl": "https://www.bcb.gov.br/estatisticas/sgs",
       "docs": "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic",
-      "rawDocs": "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic (API pattern: https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json)",
+      "rawDocs": "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic",
       "accessMethod": "API (REST) + web",
       "accessType": "Open API",
       "formats": [
@@ -1963,7 +1968,7 @@
       "description": "~20k+ series: Selic, CDI, FX, IPCA, credit stock/rates, monetary aggregates, balance of payments, by numeric series code.",
       "license": "Open",
       "authRequired": "None",
-      "limitations": "Date range per call <=10y; need series codes.",
+      "limitations": "Date range per call <=10y; need series codes. API URL template: https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados?formato=json.",
       "relevance": "SME/fintech",
       "lastVerified": "2026-11-15"
     },
@@ -2822,7 +2827,7 @@
       "authRequired": "None",
       "limitations": "Multiple bases with distinct scales/coverage.",
       "relevance": "Agro/Land",
-      "lastVerified": "2026-06-25"
+      "lastVerified": "2026-11-30"
     },
     {
       "id": "inde-infraestrutura-nacional-de-dados-espaciais-90",
@@ -3325,7 +3330,7 @@
       "url": "https://www.cnj.jus.br/sistemas/datajud/",
       "rawUrl": "https://www.cnj.jus.br/sistemas/datajud/",
       "docs": "https://datajud-wiki.cnj.jus.br/api-publica/",
-      "rawDocs": "https://datajud-wiki.cnj.jus.br/api-publica/ ; api-publica.datajud.cnj.jus.br",
+      "rawDocs": "https://datajud-wiki.cnj.jus.br/api-publica/",
       "accessMethod": "API (Elasticsearch-style POST)",
       "accessType": "Free key",
       "formats": [
@@ -3337,7 +3342,7 @@
       "description": "Public metadata for judicial cases nationwide: class, subject, court, movements (excludes sealed cases & party personal data).",
       "license": "Open (Resol. 331/2020); LGPD",
       "authRequired": "Public API key (published)",
-      "limitations": "Per-tribunal endpoints; metadata only; bulk raw-event consumption limited.",
+      "limitations": "Per-tribunal endpoints; metadata only; bulk raw-event consumption limited. Use the tribunal-specific path on the API host api-publica.datajud.cnj.jus.br.",
       "relevance": "SME/fintech",
       "lastVerified": "2026-11-15"
     },
@@ -3377,10 +3382,10 @@
       "location": "-",
       "domain": "Judiciary / legal",
       "url": "https://portal.stf.jus.br/jurisprudencia/",
-      "rawUrl": "https://portal.stf.jus.br/jurisprudencia/ ; https://portal.stf.jus.br/hotsites/corteaberta/",
-      "docs": "",
-      "rawDocs": "panels (Corte Aberta)",
-      "accessMethod": "web query + panels",
+      "rawUrl": "https://portal.stf.jus.br/jurisprudencia/",
+      "docs": "https://portal.stf.jus.br/hotsites/corteaberta/",
+      "rawDocs": "https://portal.stf.jus.br/hotsites/corteaberta/",
+      "accessMethod": "Case law search and Corte Aberta panels",
       "accessType": "Open",
       "formats": [
         "HTML",
@@ -3394,7 +3399,12 @@
       "authRequired": "None",
       "limitations": "Research-oriented; not bulk structured download. Manual browser check 2026-07-01: works.",
       "relevance": "General/Infra",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-30",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "Pesquisa de jurisprudência e painéis Corte Aberta"
+      }
     },
     {
       "id": "stj-portal-de-dados-abertos-110",
@@ -3668,10 +3678,10 @@
       "location": "-",
       "domain": "Energy planning / grid",
       "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos",
-      "rawUrl": "https://www.epe.gov.br/pt/publicacoes-dados-abertos ; https://dados.ons.org.br/",
-      "docs": "",
-      "rawDocs": "ONS CKAN; EPE webmap",
-      "accessMethod": "download + dashboards + GIS",
+      "rawUrl": "https://www.epe.gov.br/pt/publicacoes-dados-abertos",
+      "docs": "https://dados.ons.org.br/",
+      "rawDocs": "https://dados.ons.org.br/",
+      "accessMethod": "Downloads, EPE maps and ONS CKAN data",
       "accessType": "Open",
       "formats": [
         "CSV",
@@ -3686,7 +3696,12 @@
       "authRequired": "None",
       "limitations": "-",
       "relevance": "SME/fintech",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-30",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "Downloads, mapas da EPE e dados do ONS via CKAN"
+      }
     },
     {
       "id": "anac-dados-abertos-datasearch-120",
@@ -3696,10 +3711,10 @@
       "location": "-",
       "domain": "Air transport",
       "url": "https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos",
-      "rawUrl": "https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos ; https://datasearch.anac.gov.br/",
-      "docs": "",
-      "rawDocs": "DataSearch portal",
-      "accessMethod": "web query + download",
+      "rawUrl": "https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos",
+      "docs": "https://datasearch.anac.gov.br/",
+      "rawDocs": "https://datasearch.anac.gov.br/",
+      "accessMethod": "DataSearch queries and downloads",
       "accessType": "Open",
       "formats": [
         "CSV",
@@ -3714,7 +3729,12 @@
       "authRequired": "None",
       "limitations": "Some catalog needs thematic navigation; DSL query engine can be slow.",
       "relevance": "SME/fintech",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-15",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "Consultas no DataSearch e downloads"
+      }
     },
     {
       "id": "antt-dados-abertos-monitriip-121",
@@ -3743,7 +3763,7 @@
       "authRequired": "None",
       "limitations": "Some datasets discontinued; check validity; Monitriip files are heavy.",
       "relevance": "SME/fintech",
-      "lastVerified": "2026-06-25"
+      "lastVerified": "2026-11-30"
     },
     {
       "id": "antaq-estatistico-aquaviario-122",
@@ -3809,8 +3829,8 @@
       "url": "https://www.gov.br/anatel/pt-br/dados",
       "rawUrl": "https://www.gov.br/anatel/pt-br/dados",
       "docs": "https://www.gov.br/anatel/pt-br/dados/dados-abertos",
-      "rawDocs": "https://www.gov.br/anatel/pt-br/dados/dados-abertos ; Mosaico",
-      "accessMethod": "download + panels + web query",
+      "rawDocs": "https://www.gov.br/anatel/pt-br/dados/dados-abertos",
+      "accessMethod": "Downloads, panels and Mosaico web queries",
       "accessType": "Open",
       "formats": [
         "CSV",
@@ -3824,7 +3844,12 @@
       "authRequired": "None",
       "limitations": "Offer dispersed across 'Dados', 'Painéis' & 'Dados Abertos'.",
       "relevance": "SME/fintech",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-15",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "Downloads, painéis e consultas no Mosaico"
+      }
     },
     {
       "id": "inpi-dados-abertos-busca-pepi-125",
@@ -3834,10 +3859,10 @@
       "location": "-",
       "domain": "Intellectual property",
       "url": "https://www.gov.br/inpi/pt-br/acesso-a-informacao/dados-abertos",
-      "rawUrl": "https://www.gov.br/inpi/pt-br/acesso-a-informacao/dados-abertos ; https://busca.inpi.gov.br/pePI/",
-      "docs": "",
-      "rawDocs": "open data + pePI search",
-      "accessMethod": "web search + download",
+      "rawUrl": "https://www.gov.br/inpi/pt-br/acesso-a-informacao/dados-abertos",
+      "docs": "https://busca.inpi.gov.br/pePI/",
+      "rawDocs": "https://busca.inpi.gov.br/pePI/",
+      "accessMethod": "Open data downloads and pePI search",
       "accessType": "Open",
       "formats": [
         "CSV",
@@ -3852,7 +3877,12 @@
       "authRequired": "None for anonymous search",
       "limitations": "Bulk open data limited & expanding; coverage caveats on older acervo.",
       "relevance": "SME/fintech",
-      "lastVerified": "2026-11-15"
+      "lastVerified": "2026-11-30",
+      "pt": {
+        "description": "",
+        "granularity": "",
+        "accessMethod": "Download de dados abertos e busca no pePI"
+      }
     },
     {
       "id": "cnpq-painel-lattes-plataforma-lattes-126",
@@ -3862,10 +3892,10 @@
       "location": "-",
       "domain": "Research / S&T human capital",
       "url": "https://lattes.cnpq.br/",
-      "rawUrl": "https://lattes.cnpq.br/ ; http://estatico.cnpq.br/painelLattes/",
-      "docs": "",
-      "rawDocs": "panels + curriculum XML",
-      "accessMethod": "web + curriculum XML",
+      "rawUrl": "https://lattes.cnpq.br/",
+      "docs": "http://estatico.cnpq.br/painelLattes/",
+      "rawDocs": "http://estatico.cnpq.br/painelLattes/",
+      "accessMethod": "Lattes panels and curriculum XML",
       "accessType": "Open",
       "formats": [
         "XML",
@@ -3879,11 +3909,11 @@
       "authRequired": "None",
       "limitations": "No clean bulk API; scraping constraints.",
       "relevance": "General/Infra",
-      "lastVerified": "2026-11-15",
+      "lastVerified": "2026-11-30",
       "pt": {
         "description": "Currículos de pesquisadores (Lattes), painéis agregados por área, região e instituição; diretório de grupos de pesquisa.",
         "granularity": "pesquisador / instituição",
-        "accessMethod": "web + XML do currículo"
+        "accessMethod": "Painéis Lattes e XML dos currículos"
       }
     },
     {

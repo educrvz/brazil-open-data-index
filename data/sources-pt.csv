@@ -48,7 +48,7 @@ ANVISA - Dados Abertos,"Medicamentos, cosméticos e alimentos registrados, preç
 STJ - Portal de Dados Abertos,"Processos em tramitação, íntegras e metadados de decisões terminativas e acórdãos, além de bases jurisdicionais e administrativas.",,
 LexML / Planalto - Legislação,"Leis, decretos e atos normativos federais (e alguns estaduais), com metadados e texto integral; busca estruturada no LexML.",,
 ANP - Dados Abertos / CDP,"Levantamento semanal de preços de combustíveis por posto e município, produção de petróleo e gás por campo, reservas, vendas de derivados, biocombustíveis, E&P, incidentes.",,
-CNPq - Painel Lattes / Plataforma Lattes,"Currículos de pesquisadores (Lattes), painéis agregados por área, região e instituição; diretório de grupos de pesquisa.",pesquisador / instituição,web + XML do currículo
+CNPq - Painel Lattes / Plataforma Lattes,"Currículos de pesquisadores (Lattes), painéis agregados por área, região e instituição; diretório de grupos de pesquisa.",pesquisador / instituição,Painéis Lattes e XML dos currículos
 MJSP - SINESP / Estatísticas de Segurança Pública,"Homicídios, roubos, roubo e furto de veículos, violência de gênero, apreensões de armas, população carcerária, por estado e município.",UF / município (agregado) / tipo de crime,
 SSP-SP - Estatísticas de Criminalidade,"Dados mensais de crimes contra a vida e o patrimônio, violência sexual, infrações de drogas e produtividade policial (SP).",delegacia / município,
 Ministério do Turismo - Estatísticas e Indicadores,"Chegadas de turistas, receita e despesa cambial do turismo, financiamentos e indicadores do Brasil e do exterior.",Brasil / UF / fluxos turísticos,
@@ -59,3 +59,9 @@ DATA.RIO / Datalake Rio,"Dados urbanos, geográficos, sociais e operacionais da 
 Dados Abertos da PBH,CKAN: grande variedade de bases urbanas e administrativas.,,
 Dados Abertos Porto Alegre,Bases de governo aberto sobre a cidade e a administração.,,
 Dados Abertos PMV (Vitória),API municipal de dados abertos (JSON) com documentação; combine com o Geoweb e o portal da transparência.,,
+IPEAdata,,,"API OData v4, consultas online, R (ipeadatar) e Python (ipeadatapy)"
+STF - Jurisprudência / Corte Aberta,,,Pesquisa de jurisprudência e painéis Corte Aberta
+EPE - Webmap / Balanço Energético; ONS,,,"Downloads, mapas da EPE e dados do ONS via CKAN"
+ANAC - Dados Abertos / DataSearch,,,Consultas no DataSearch e downloads
+ANATEL - Dados Abertos / Mosaico,,,"Downloads, painéis e consultas no Mosaico"
+INPI - Dados Abertos / Busca (pePI),,,Download de dados abertos e busca no pePI
