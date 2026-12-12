@@ -59,3 +59,4 @@ DATA.RIO / Datalake Rio,"Dados urbanos, geográficos, sociais e operacionais da 
 Dados Abertos da PBH,CKAN: grande variedade de bases urbanas e administrativas.,,
 Dados Abertos Porto Alegre,Bases de governo aberto sobre a cidade e a administração.,,
 Dados Abertos PMV (Vitória),API municipal de dados abertos (JSON) com documentação; combine com o Geoweb e o portal da transparência.,,
+Dado Bruto,"Dados oficiais do Brasil organizados para os 5.571 municípios, os 27 estados e o país, com fonte e data em cada número, gráficos e CSV.","municipal, estadual, nacional",web + CSV
