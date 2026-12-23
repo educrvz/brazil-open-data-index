@@ -1,78 +1,55 @@
 # Brazil Open Data Index — instructions for AI tools and people
 
-Read natively by Codex. `CLAUDE.md` and `GEMINI.md` import this file, so Claude Code
-and Gemini CLI follow the same rules. Edit the rules here, nowhere else.
+`CLAUDE.md` and `GEMINI.md` import this file. Edit rules here only.
 
 <!-- project-kit:start -->
-## This folder is the one home of Brazil Open Data Index
+Repo: https://github.com/educrvz/brazil-open-data-index · Notion: https://app.notion.com/p/41aeeae1044a81518b0bfe8f8acf767a · Secrets vault: none (no secrets) · Registry: `brazil-open-data-index` in `dccrvz/project-kit`
 
-- Repo: https://github.com/educrvz/brazil-open-data-index · Notion: https://app.notion.com/p/41aeeae1044a81518b0bfe8f8acf767a · Secrets vault: none (no secrets)
-- Registry entry: `brazil-open-data-index` in `dccrvz/project-kit` → `projects.json`
+## Start here
 
-## Before you change anything
+1. Live copy check: `.project-home.json` must exist and its `repo` must match `git remote get-url origin`.
+   If you find `STALE_COPY.md`, stop and work in the path it names.
+2. `git pull` first. Other people and AI sessions push here.
+3. Read `docs/CONTEXT.md`, `docs/RUNBOOK.md` (commands, deploy, secrets) and the top of `PROGRESS.md`.
 
-1. Confirm this is the live copy: `.project-home.json` is here and its `repo` matches
-   `git remote get-url origin`. If you find `STALE_COPY.md`, stop and go to the path it names.
-2. Run `git pull`. Other people and other AI sessions also work here.
-3. Read `docs/CONTEXT.md`, `docs/RUNBOOK.md` and the latest entries at the top of
-   `PROGRESS.md`. Skim the titles in `docs/decisions/`.
-4. Before you build something, search `PROGRESS.md` and the code. It may already exist.
+## Hard rules
 
-## Rules
+- Secrets live only in the vault (none (no secrets)) and the git-ignored `.env`. New secret: add the key
+  (no value) to `.env.example` and a row to the RUNBOOK secrets table, then ask the human for the value.
+- No real client or personal data in git, tests, fixtures, logs, screenshots, issues or PR bodies.
+- `./scripts/check.sh` must pass before any deploy. Deploy and roll back only as `docs/RUNBOOK.md` says;
+  back up first when a change touches production data or the schema.
+- Ask the human before anything irreversible or outward-facing (deleting data, prod schema, messaging
+  real customers, spending, access changes).
+- Docs disagree with code: trust the code, fix the doc in the same commit. Lasting choice: new ADR in
+  `docs/decisions/` (never rewrite an old one; supersede it). Keep `docs/leader/` true if it exists.
+- Code and commits in English; user-facing copy in the client's language.
 
-- **Never commit secrets.** Real values live only in the vault (none (no secrets)) and in the local,
-  git-ignored `.env`. If you need a new secret: add the key (no value) to `.env.example`,
-  add a row to the secrets table in `docs/RUNBOOK.md`, and ask the human to store the value.
-- Never put real client or personal data in git, tests, fixtures, logs, screenshots or issues.
-- **Check before every deploy:** `./scripts/check.sh` must pass. Never deploy a red check.
-- **Deploy and roll back only as `docs/RUNBOOK.md` describes.** Take a backup first when a
-  change touches production data or the database schema.
-- **Log every change.** Add a new entry to the top of `PROGRESS.md` (format below) in the
-  same commit as the change, then push.
-- **Keep the docs true.** When reality changes, update them in the same commit:
-  `docs/CONTEXT.md` (what, who, architecture, data, integrations), `docs/RUNBOOK.md`
-  (run, test, deploy, rollback, logs, secrets, common issues), and a new ADR in
-  `docs/decisions/` for any lasting choice. Never rewrite an old ADR; supersede it.
-- If the docs and the code disagree, trust the code, fix the docs and note it in PROGRESS.
-- Ask the human first before anything irreversible or outward-facing: deleting data,
-  production schema changes, messaging real customers, spending money, changing access.
-- If the expected product behavior is unclear, ask. Do not invent it.
-- Keep changes small. Commit messages say why. Code and commits in English; user-facing
-  copy in the client's language.
-- Notion: when the Notion connector works, copy the PROGRESS entry into the project's
-  Notion maintenance log. If it does not, write `Notion: pending` in the entry.
+## PROGRESS.md
 
-## Browser and screen policy (never hijack Edu's browser/screen)
-
-When you need web or browser access, use this order and stop at the first that works:
-
-1. **No browser:** fetch/curl, CLI tools, APIs, built-in web fetch/search.
-2. **Headless browser:** Playwright/Puppeteer in headless mode. No visible window, never take focus.
-3. **Your own sandboxed/built-in browser**, running in the background, never switching the
-   human's active screen, Space or app.
-4. **Edu's real browser (Chrome) or computer use: last resort only. Ask first and wait for a yes.**
-   Never switch apps, Spaces or windows on the human's machine without approval.
-
-## PROGRESS.md entry format (newest first)
+Add an entry at the top in the same commit as the change:
 
 ```
 ## YYYY-MM-DD — short title (name + AI tool)
-What changed and why. Checks run and their results.
-Deployed: yes/no (commit, where). Rollback: how, if not the standard one.
-Open items, risks, Notion: done/pending.
+What changed and why. Checks run and results. Deployed: yes/no (commit, where).
+Open items; `no item changes` if the items table didn't change.
 ```
+
+If `PROGRESS.md` has an items table under the H1 (`ID | Item | Stage | Updated | Link | …`), update the row
+in the same commit when an item changes stage. IDs are `<slug>-<n>`; stages: captured, in progress, fixed,
+deployed, tested, dropped (pt-BR equivalents accepted). External waits stay `in progress` with
+Waiting on and a Review date (`YYYY-MM-DD`). The progress guard hook checks this table.
 <!-- project-kit:end -->
 
 ## Rules specific to this project
 
-- The catalog lives in `data/sources.csv` (English) and `data/sources-pt.csv` (Portuguese
-  overrides by `Name`). Never edit `src/sources.json` or `public/data/sources.csv` by hand:
-  `npm run build:data` generates them.
-- Only add a source with a real, official (or clearly labelled community) URL that you
-  opened yourself. Never invent sources, URLs, licenses or coverage.
-- When you change a link, run `npm run check:links` and set `Last Verified` to today only
-  for rows you actually checked.
-- The repo is public: no personal data, no internal notes, no client names in commits.
-- UI copy is bilingual. Any new UI text needs both English and Portuguese.
-
-At the end of every run, follow the global "End of every run: update Notion" rule (Notion Task Database collection://31eeeae1-044a-800c-b3ee-000b62f0ae9f).
+- Edit the catalog only in `data/sources.csv` (English) and `data/sources-pt.csv` (Portuguese
+  overrides matched by `Name`). `src/sources.json` and `public/data/sources.csv` are generated by
+  `npm run build:data` but tracked in git: regenerate and commit them with the CSV change, never edit them by hand.
+- Only add a source with a real, official (or clearly labelled community) URL you opened yourself.
+  Never invent sources, URLs, licenses or coverage.
+- After changing a link, run `npm run check:links` and set `Last Verified` to today only for rows you
+  actually checked. 403/429/timeouts from gov sites are usually bot protection (see RUNBOOK) — not a dead link.
+- Public repo: no personal data, internal notes or client names in commits, issues or PR bodies.
+- UI copy is bilingual: every new string goes in both the `en` and `pt` dictionaries in `src/main.jsx`.
+- Node 22 (what CI uses); setup and checks are in `docs/RUNBOOK.md`.
