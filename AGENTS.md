@@ -76,3 +76,8 @@ Open items, risks, Notion: done/pending.
 - UI copy is bilingual. Any new UI text needs both English and Portuguese.
 
 At the end of every run, follow the global "End of every run: update Notion" rule (Notion Task Database collection://31eeeae1-044a-800c-b3ee-000b62f0ae9f).
+
+## Cleanup backlog
+
+- `docs/cleanup-candidates.md` lists the dead-code candidates found by the 2026-12-23 audit. Consider them when you
+  touch those areas. Re-verify each one, and follow the file's archive steps (tag first, one small PR) before deleting anything.

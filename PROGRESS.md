@@ -13,6 +13,14 @@
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
 
+## 2026-12-23 — Dead-code audit: cleanup candidates recorded, nothing deleted (Claude Opus 5.5, T3 Code)
+
+- Added `docs/cleanup-candidates.md` with the proven and unproven deletion candidates for this repo from a
+  read-only audit of all 51 repos, plus the archive-first steps (tag, small PR, `docs/ARCHIVE.md`).
+- Why: Edu chose not to delete anything yet. He wants the list to hand when he next works here.
+- Checks: documentation only. No code changed.
+- Next: when working in an area that the file lists, re-verify the item, then follow its archive steps.
+
 ## 2026-11-30 — Restore secondary links and verify the catalog (Codex)
 
 Checked 165 distinct Source and Docs links. The checker counted 140 HTTP successes and 25 exceptions (nine HTTP 403, five HTTP 429, eleven connection, certificate or client errors). Three links changed host. ANTT timed out on the first request and then displayed its actual dataset catalog. GeoSGB displayed data services. The MDS VIS DATA link returned HTTP 200 at the ministry's temporary maintenance notice. Retained its previous data verification date.
