@@ -9,7 +9,8 @@ git clone https://github.com/educrvz/brazil-open-data-index.git
 cd brazil-open-data-index
 npm ci
 ```
-No `.env` needed: the project has no secrets.
+Needs Node 22 (CI version; Vite 7 needs at least Node 20.19). No `.env` needed: the project has no secrets.
+On newer npm, `npm ci` warns that `fsevents` has install scripts; it is harmless (macOS-only optional dep) — no approval needed.
 
 ## Run locally
 ```bash

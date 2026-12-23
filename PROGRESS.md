@@ -13,6 +13,19 @@
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
 
+## 2026-12-23 — Trim agent instructions to what the code can't tell you (Claude Opus 5.5)
+
+AGENTS.md 78 → 55 lines; CLAUDE.md/GEMINI.md now just `@AGENTS.md`. Replaced the project-kit block
+with the slimmed kit template; removed the duplicated global browser policy and end-of-run Notion
+line. Project rules now also say the generated catalog files are tracked, where the `en`/`pt`
+dictionaries live, and that Node 22 is the CI version. RUNBOOK setup now states the Node version
+and that the `fsevents` install-scripts warning from `npm ci` is harmless.
+Checks: `./scripts/check.sh` PASS in the work clone and in a fresh clone of the branch;
+`npm run check:links` ran (report only, exit 0; same bot-protection/TLS failure groups as bodi-7);
+`npm run dev` served HTTP 200. `npm audit`: 2 vulnerabilities (cross-spawn critical, semver
+moderate), not fixed here. Backups of the old files are outside the repo (agent-ready-backups/2026-12-23).
+Deployed: no (draft PR). No item changes. Notion: pending.
+
 ## 2026-11-30 — Restore secondary links and verify the catalog (Codex)
 
 Checked 165 distinct Source and Docs links. The checker counted 140 HTTP successes and 25 exceptions (nine HTTP 403, five HTTP 429, eleven connection, certificate or client errors). Three links changed host. ANTT timed out on the first request and then displayed its actual dataset catalog. GeoSGB displayed data services. The MDS VIS DATA link returned HTTP 200 at the ministry's temporary maintenance notice. Retained its previous data verification date.
