@@ -4,7 +4,7 @@
 > commit whenever reality changes.
 
 ## In one paragraph
-A public, bilingual (English / Portuguese) catalog of 144 Brazilian public data sources:
+A public, bilingual (English / Portuguese) catalog of 166 Brazilian public data sources:
 federal, state and municipal transparency portals, open-data catalogs, APIs and bulk
 files, grouped into categories with access type, formats and granularity. It exists so
 researchers, journalists and builders can find the right official source fast, and as a

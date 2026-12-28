@@ -48,6 +48,7 @@ const LEVEL_LABELS_PT = {
 };
 
 const DOMAIN_LABELS_PT = {
+  "Official gazettes / transparency": "Diários oficiais / transparência",
   "Agribusiness price indicators": "Indicadores de preços do agronegócio",
   "Agriculture & livestock": "Agricultura e pecuária",
   "Air transport": "Transporte aéreo",
