@@ -37,7 +37,7 @@ rate limiting: open it in a normal browser before changing the data.
 - How: run `./scripts/check.sh`, then push to `main`. Vercel builds (`npm run build`, output `dist`) and promotes it.
   Pull requests get a Vercel preview URL.
 - After deploying: open https://brazil-open-data-index.vercel.app, check the source count
-  ("144 fontes") and that the EN/PT switch works.
+  ("166 fontes") and that the EN/PT switch works.
 - Log it in `PROGRESS.md` (commit, where, result).
 
 ## Roll back

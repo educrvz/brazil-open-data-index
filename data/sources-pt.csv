@@ -65,3 +65,25 @@ EPE - Webmap / Balanço Energético; ONS,,,"Downloads, mapas da EPE e dados do O
 ANAC - Dados Abertos / DataSearch,,,Consultas no DataSearch e downloads
 ANATEL - Dados Abertos / Mosaico,,,"Downloads, painéis e consultas no Mosaico"
 INPI - Dados Abertos / Busca (pePI),,,Download de dados abertos e busca no pePI
+Diário Oficial — São Paulo (SP),"Consulte atos administrativos, nomeações e avisos oficiais publicados em São Paulo. Confira a data da edição e o órgão responsável.",ato ou edição,Busca por texto e consulta de edições
+Diário Oficial — Rio de Janeiro (RJ),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Rio de Janeiro. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Minas Gerais (MG),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Minas Gerais. Confira a data da edição e o órgão responsável.",página ou seção,Busca por texto e consulta de edições
+Diário Oficial — Espírito Santo (ES),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Espírito Santo. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Paraná (PR),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Paraná. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Santa Catarina (SC),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Santa Catarina. Confira a data da edição e o órgão responsável.",ato ou edição,Busca por texto e consulta de edições
+Diário Oficial — Rio Grande do Sul (RS),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Rio Grande do Sul. Confira a data da edição e o órgão responsável.",ato,Busca por texto e consulta de edições
+Diário Oficial — Mato Grosso do Sul (MS),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Mato Grosso do Sul. Confira a data da edição e o órgão responsável.",página ou edição,Busca por texto e consulta de edições
+Diário Oficial — Goiás (GO),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Goiás. Confira a data da edição e o órgão responsável. Confira as condições para uso comercial.",edição,Busca por texto e consulta de edições
+Diário Oficial — Distrito Federal (DF),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Distrito Federal. Confira a data da edição e o órgão responsável.",ato ou edição,Busca por texto e consulta de edições
+Diário Oficial — Mato Grosso (MT),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Mato Grosso. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Amazonas (AM),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Amazonas. Confira a data da edição e o órgão responsável.",página ou edição,Busca por texto e consulta de edições
+Diário Oficial — Amapá (AP),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Amapá. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Pernambuco (PE),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Pernambuco. Confira a data da edição e o órgão responsável. Edições antigas ficam em acervo separado.",ato ou edição,Busca por texto e consulta de edições
+Diário Oficial — Alagoas (AL),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Alagoas. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Sergipe (SE),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Sergipe. Confira a data da edição e o órgão responsável.",edição,Busca por texto e consulta de edições
+Diário Oficial — Pará (PA),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Pará. Confira a data da edição e o órgão responsável. Se a busca falhar, consulte pela data.",página ou edição,Consulta de edições por data
+Diário Oficial — Rondônia (RO),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Rondônia. Confira a data da edição e o órgão responsável. Localize a edição pela data.",edição,Consulta de edições por data
+Diário Oficial — Roraima (RR),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Roraima. Confira a data da edição e o órgão responsável. A busca por texto pode exigir CAPTCHA.",edição,Consulta de edições por data
+Diário Oficial — Acre (AC),"Consulte atos administrativos, nomeações e avisos oficiais publicados em Acre. Confira a data da edição e o órgão responsável. Consulte manualmente pelo portal.",edição,Consulta de edições por data
+Diário Oficial da União (DOU),"Localize normas federais, atos de pessoal e avisos de licitação por seção, data e órgão.","ato, seção ou edição",Busca por texto e data
+Querido Diário,Pesquise diários municipais das cidades cobertas e confira o texto na publicação original.,município e edição,Busca no portal e API

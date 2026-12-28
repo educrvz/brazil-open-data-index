@@ -5,7 +5,7 @@ A public, contribution-friendly index of Brazilian public datasets, APIs, portal
 The site supports English and Portuguese through the in-page language switcher.
 Visitors from Brazil default to Portuguese based on Vercel geolocation. Manual language choices are saved in the browser and override the geolocation default.
 
-The site is built from `data/sources.csv`, which currently contains 144 sources. Links were last checked on 2026-11-15 (`npm run check:links`).
+The site is built from `data/sources.csv`, which currently contains 166 sources. Check current link availability (`npm run check:links`).
 
 Live site: https://brazil-open-data-index.vercel.app
 

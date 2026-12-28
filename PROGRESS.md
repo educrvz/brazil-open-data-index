@@ -13,6 +13,10 @@
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
 
+## 2026-12-28 — Make official gazettes discoverable in both languages (Codex GPT-6.3 Astra)
+
+Added 20 state-level portals including the Federal District, the federal DOU and the municipal Querido Diário index. Used public portal checks and bilingual descriptions. Checked source and translated CSVs through the generator. The pre-deploy check passed. Headless Chromium rendered 166 cards including 22 gazette cards in both languages. The link checker returned 168 of 188 OK. Of the 20 warnings, 18 concern existing sources. Minas Gerais loaded in Chromium despite a certificate-chain warning in Node. Querido Diário documentation responded separately, but its API availability varies. No public rollout in this step. Review the source selection and the two warnings in the PR. Notion tracked with the catalog maintenance log.
+
 ## 2026-12-23 — Dead-code audit: cleanup candidates recorded, nothing deleted (Claude Opus 5.5, T3 Code)
 
 - Added `docs/cleanup-candidates.md` with the proven and unproven deletion candidates for this repo from a
